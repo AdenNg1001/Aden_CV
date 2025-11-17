@@ -1,0 +1,491 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Confirmation: I understand the task and have converted the provided CV into a single-file semantic HTML/CSS resume. -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nguyen Pham Thien An — Marketing Executive</title>
+
+  <!--
+    Update this email address if it changes.
+    To edit content sections, search for the section comments (e.g., <!-- Start Experience Section -->).
+  -->
+  <style>
+    /* Basic reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+                   Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color: #1d1d1f;
+      background-color: #f5f7f9;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.45;
+      font-size: 16px;
+      padding: 32px 20px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(17, 24, 39, 0.06);
+      padding: 32px 40px;
+      border: 1px solid rgba(17,24,39,0.04);
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin: 0;
+      line-height: 1.05;
+      color: #0b2545;
+      letter-spacing: -0.5px;
+    }
+
+    .title {
+      color: #34405a;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 4px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      color: #374151;
+      font-size: 0.95rem;
+    }
+
+    .contact a {
+      color: #0b66c2;
+      text-decoration: none;
+    }
+    .contact a:hover { text-decoration: underline; }
+
+    /* Divider */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, rgba(17,24,39,0.06), rgba(17,24,39,0.02));
+      margin: 18px 0;
+      border-radius: 1px;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    section h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px 0;
+      color: #0b2545;
+      border-left: 4px solid #0b66c2;
+      padding-left: 10px;
+      font-weight: 700;
+    }
+
+    p.lead {
+      margin: 0;
+      color: #374151;
+    }
+
+    /* Lists and items */
+    .job {
+      margin-bottom: 12px;
+    }
+    .job .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+    .job .job-title {
+      font-weight: 700;
+      color: #0b2545;
+    }
+    .job .job-meta {
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .subtle {
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+
+    /* Two-column small details (links & skills) */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .skills-list, .links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .skill-pill {
+      background: rgba(11,102,194,0.06);
+      color: #0b66c2;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(11,102,194,0.08);
+    }
+
+    .links-list a {
+      display: inline-block;
+      font-size: 0.95rem;
+      color: #0b66c2;
+      text-decoration: none;
+    }
+
+    .links-list a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.92rem;
+      color: #6b7280;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 720px) {
+      .container { padding: 22px; }
+      h1 { font-size: 1.6rem; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    /* Print-friendly */
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { box-shadow: none; border: none; border-radius: 0; padding: 18px; }
+      a { color: #0b66c2; text-decoration: none; }
+      header, main, footer { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document" aria-label="Resume — Nguyen Pham Thien An">
+    <header>
+      <!-- Top: Name & Contact -->
+      <div class="name-row">
+        <div>
+          <h1>Nguyen Pham Thien An</h1>
+          <div class="title">Marketing Executive</div>
+        </div>
+
+        <div class="meta contact" aria-label="Contact information">
+          <!-- Update email/phone if changed -->
+          <div><a href="mailto:thienannguyen10012001@gmail.com">thienannguyen10012001@gmail.com</a></div>
+          <div class="subtle">Ho Chi Minh City, Vietnam</div>
+          <div class="subtle">Date of birth: 10 Jan 2001</div>
+          <div class="subtle">Nationality: Vietnam</div>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:12px;">
+        <div>
+          <ul class="links-list" aria-label="Online profiles and portfolio">
+            <li><a href="https://www.facebook.com/thienan10012001" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/thienan_thv/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/in/thienanng/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://docs.google.com/presentation/d/1sAZQlLoZoYkoVi7xnJe2ANdqlREWnvr7/edit?usp=sharing" target="_blank" rel="noopener">Portfolio (Presentations)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <ul class="links-list" aria-hidden="false">
+            <li><a href="https://drive.google.com/file/d/1mr5sePADX9dgGLeskbsE_IVXFFBMGdcV/view?usp=sharing" target="_blank" rel="noopener">Project Files</a></li>
+            <li><a href="https://www.diningcity.vn/" target="_blank" rel="noopener">DiningCity (Employer)</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="divider" role="separator" aria-hidden="true"></div>
+
+    <main>
+      <!-- Start Profile Section -->
+      <section aria-labelledby="profile">
+        <h2 id="profile">Profile</h2>
+        <p class="lead">
+          Have expertise in both Management and Digital Marketing. Experienced in developing and executing digital marketing projects using SEO, SEM, email marketing, social media, and content strategies to drive brand visibility and business value. Skilled at teamwork, event management, and producing marketing collateral.
+        </p>
+      </section>
+
+      <!-- Start Education Section -->
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Bachelor of Digital Marketing — RMIT International University Vietnam</div>
+              <div class="job-meta">Ho Chi Minh City — Oct 2019 — Dec 2022</div>
+            </div>
+          </div>
+
+          <ul>
+            <li>Major: Digital Marketing • Minor: Management</li>
+          </ul>
+
+          <!-- Course Projects & Highlights -->
+          <div style="margin-top:8px;">
+            <strong class="subtle">Selected coursework & project highlights</strong>
+            <ul>
+              <li><strong>Digital Marketing Communication</strong> (Nov 2020 — Jan 2021): Designed an integrated IMC campaign for MILO; performed brand audits for Bath & Body Works and The Body Shop.</li>
+              <li><strong>Social Mobile Marketing</strong> (Nov 2021 — Jan 2022): Conducted social listening for MB Bank and proposed a mobile marketing campaign including an eMBee assistant feature.</li>
+              <li><strong>Digital Content Creation</strong> (Feb 2022 — May 2022): Built creative briefs and content calendars for client projects (REFILL). Produced short- and long-form content.</li>
+              <li><strong>Marketing Intelligence</strong> (Jul 2022 — Sep 2022): Wrote a market research plan for Panasonic and developed digital marketing plans for Bo Ong Hoang; recognized as a Top Pitching Team.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Start Employment Section -->
+      <section aria-labelledby="employment">
+        <h2 id="employment">Employment History</h2>
+
+        <!-- Part-time role -->
+        <div class="job" aria-label="3 Cham Coffee and Studio role">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Part-time Digital Marketing Strategist — 3 Cham Coffee and Studio</div>
+              <div class="job-meta">Ho Chi Minh City — Mar 2022 — Jun 2022</div>
+            </div>
+          </div>
+          <ul>
+            <li>Analyzed past marketing initiatives and restructured marketing efforts to grow readership and attract new customers.</li>
+            <li>Applied knowledge of branding, visual design, and digital marketing to support communications.</li>
+            <li>Managed customer relations and resolved inquiries to ensure positive experiences.</li>
+          </ul>
+          <div class="subtle">Achievements: Ongoing development of communication and customer service skills.</div>
+        </div>
+
+        <!-- DiningCity roles -->
+        <div class="job" aria-label="DiningCity Marketing Intern">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Marketing Intern — DiningCity Vietnam</div>
+              <div class="job-meta">Ho Chi Minh City — Mar 2023 — Aug 2023</div>
+            </div>
+            <div class="job-meta">Report & campaign work linked in portfolio</div>
+          </div>
+          <ul>
+            <li>Assisted Head of Marketing with daily operations and campaign execution.</li>
+            <li>Designed and wrote copy for social media, website, and marketing collateral.</li>
+            <li>Built and maintained relationships with restaurants, partners, and customers.</li>
+            <li>Supported business development by crafting appealing restaurant listings and conducting market research.</li>
+            <li>Monitored KPIs and provided insights to optimize performance.</li>
+          </ul>
+          <div class="subtle">Achievements:
+            <ul>
+              <li>Established partnerships with over 200 restaurants &amp; bars across Ho Chi Minh City, Hanoi, and Da Nang.</li>
+              <li>Enhanced website features including Collections, Shortcuts, Banners, and Blogs.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="job" aria-label="DiningCity Marketing Coordinator">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Marketing Coordinator — DiningCity Vietnam</div>
+              <div class="job-meta">Ho Chi Minh City — Aug 2023 — Jan 2024</div>
+            </div>
+          </div>
+          <ul>
+            <li>Coordinated and executed marketing initiatives (events, emails, ads, social media).</li>
+            <li>Created branded campaigns and designed marketing assets.</li>
+            <li>Set up tracking systems and prepared market & competitor reports.</li>
+            <li>Supported campaigns such as "VIP Dining Privileges" (American Express 2023; MB Bank 2024).</li>
+          </ul>
+          <div class="subtle">Achievements: Social media performance metrics: 600K+ Reach, 3.5K+ Followers, 20K+ Link Clicks.</div>
+        </div>
+
+        <div class="job" aria-label="DiningCity Marketing Executive">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Marketing Executive — DiningCity Vietnam</div>
+              <div class="job-meta">Ho Chi Minh City — Jan 2024 — Present</div>
+            </div>
+          </div>
+          <ul>
+            <li>Maintain and strengthen DiningCity's brand presence across media channels.</li>
+            <li>Coordinate marketing efforts with partners, restaurants, and media for events and campaigns.</li>
+            <li>Manage marketing budgets to maximize ROI and mentor junior team members.</li>
+            <li>Analyze customer experience across channels to identify improvements and drive growth.</li>
+            <li>Develop and implement innovative growth strategies aligned with sales goals.</li>
+          </ul>
+
+          <div style="margin-top:6px;">
+            <strong class="subtle">Organizer of:</strong>
+            <ul>
+              <li>Vietnam Restaurant Week — 20 Sep to 13 Oct 2024</li>
+              <li>Vietnam Restaurant Week: Winners' Edition — 18 Oct to 27 Oct 2024</li>
+            </ul>
+
+            <div class="subtle" style="margin-top:6px;">Achievements:
+              <ul>
+                <li>Launched Vietnam's first Restaurant Week with participation of over 100 fine-dining restaurants across Ho Chi Minh City, Hanoi, and Da Nang.</li>
+                <li>Designed POSM to ensure cohesive branding across participating venues.</li>
+                <li>Secured sponsorships from Vietnam Airlines, MB Bank, Xanh SM, and Carlsberg; collaborated with over 10 KOLs to promote the event.</li>
+                <li>Achieved high participation rates and positive feedback, strengthening DiningCity’s leadership in the dining industry.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Start Skills Section -->
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <div class="two-col">
+          <div>
+            <ul class="skills-list" aria-hidden="false">
+              <li class="skill-pill">Team Coordination</li>
+              <li class="skill-pill">Strategic Planning</li>
+              <li class="skill-pill">Social Media Management</li>
+              <li class="skill-pill">Design &amp; Content Creation</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="skills-list">
+              <li class="skill-pill">Project Management</li>
+              <li class="skill-pill">Analytics</li>
+              <li class="skill-pill">Communication</li>
+              <li class="skill-pill">Time Management</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Start Languages Section -->
+      <section aria-labelledby="languages">
+        <h2 id="languages">Languages</h2>
+        <p class="lead"><strong>Vietnamese</strong> — Native speaker · <strong>English</strong> — Highly proficient</p>
+      </section>
+
+      <!-- Start Extracurricular Section -->
+      <section aria-labelledby="extracurricular">
+        <h2 id="extracurricular">Extra-curricular Activities</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Creative Marketing Member — RMIT Marketing and Communication Club</div>
+              <div class="job-meta">Oct 2019 — Jan 2020</div>
+            </div>
+          </div>
+          <ul>
+            <li>Generated creative ideas for club visuals and social media content; collaborated with members to execute events.</li>
+            <li>Served as event photographer to capture key moments.</li>
+            <li>Supported Content Battle Event: Content Creation 101 Workshop and Young Start-Ups: What We Do in Marketing Workshops.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div>
+              <div class="job-title">Operation &amp; Marketing Member — RMIT ENACTUS Club</div>
+              <div class="job-meta">Feb 2020 — Sep 2021</div>
+            </div>
+          </div>
+          <ul>
+            <li>Curated social media content and coordinated offline promotions and booths.</li>
+            <li>Planned internet campaigns and optimized content for better reach and engagement.</li>
+            <li>Coordinated team timelines and materials for events like RMIT Career Mentoring Program Asia (2021) and RMIT Virtual Career Fair (2021).</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Start Certifications Section -->
+      <section aria-labelledby="certifications">
+        <h2 id="certifications">Certifications</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Sustainability 101</div>
+            <div class="job-meta">Apr 2022</div>
+          </div>
+          <ul>
+            <li>Learned principles informing tourism and hospitality development and ethical business practices in the sector.</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:8px;">
+          <strong class="subtle">Club recognitions (Oct 2020 — Jun 2021):</strong>
+          <ul>
+            <li>Certification of Recognition as Marketing Member — RMIT Marketing &amp; Communication Club</li>
+            <li>Certification of Recognition — Active Member, Operation Department, RMIT ENACTUS Club</li>
+            <li>Certification of Recognition — Marketing Member for Career Mentoring Program</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Start Hobbies Section -->
+      <section aria-labelledby="hobbies">
+        <h2 id="hobbies">Hobbies</h2>
+        <p class="lead">Photography · Exploring marketing trends · Reading · Dining out · Traveling</p>
+      </section>
+
+      <!-- Start References Section -->
+      <section aria-labelledby="references">
+        <h2 id="references">References</h2>
+        <ul>
+          <li>
+            <strong>Ms. Emely Pot</strong> — DiningCity Vietnam<br>
+            <a href="mailto:emely@diningcity.asia">emely@diningcity.asia</a> · <a href="tel:+84353056594">+84 35 305 6594</a>
+          </li>
+          <li style="margin-top:8px;">
+            <strong>Ms. Camellia Dinh</strong> — RMIT University<br>
+            <a href="mailto:tra.dinh2@rmit.edu.vn">tra.dinh2@rmit.edu.vn</a> · <a href="tel:+84943368009">+84 94 336 8009</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <!-- Footer note -->
+      <div class="subtle">This CV was converted from the original PDF provided by the candidate. All factual details (dates, roles, achievements) are preserved as in the source document.</div>
+    </footer>
+  </div>
+</body>
+</html>
+```
